@@ -1,0 +1,6 @@
+{
+  "name": "RAIL SAATHI",
+  "description": "RAIL SAATHI – Smart Railway Passenger Companion featuring 3D railway environments, Mutual Seat Swapping, 3D Coach Navigator, Journey Circle, Food on Track, Saathi AI, and Emergency Support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
